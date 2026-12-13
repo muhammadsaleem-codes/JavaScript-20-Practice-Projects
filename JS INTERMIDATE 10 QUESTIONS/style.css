@@ -1,0 +1,121 @@
+input{
+    padding: 10px;
+}
+
+*{
+  font-family: sans-serif;
+}
+h2{
+    font-size: 39px;
+    background-color: red;
+    color: white;
+    padding: 10px;
+    text-align: center;
+    margin-top: 0px;
+}
+
+#vh{
+    height: 100vh;
+    width: 100vh;
+}
+.mycard{
+    width: 350px;
+    border: 1px solid black;
+    padding: 8px;
+
+
+}
+#cardContainer{
+    padding: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+
+}
+
+#cardContainer button{
+    padding: 10px;
+    background-color: greenyellow;
+}
+#showAddToCard{
+    height: fit-content;
+    width: max-content;
+    border: 1px solid black;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px;
+    margin-left: 97px;
+}
+
+
+#showAddToCard button{
+    padding: 10px;
+    background-color: red;
+    color: white;
+
+}
+
+
+#cards{
+    height: 100px;
+    width: 100px;
+    border: 1px solid black;
+    border-radius: 50%;
+    padding: 10px;
+    text-align: center;
+    margin-left: 600px;
+}
+
+.card {
+    background-color: white;
+    padding: 15px;
+    margin: 10px 0;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    border: 1px solid #ddd;
+    display: flex;
+    justify-content: center;
+}
+.myowenCard {
+    background-color: lightblue;
+    padding: 20px;
+    margin: 10px;
+    border-radius: 10px;
+    border: 1px solid black;
+    height: 200px;
+    width: 200px;
+}
+button{
+    padding: 10px;
+}
+
+#orderContainer{
+    border: 1px solid black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+
+}
+#foodContainer{
+    border: 1px solid black;
+    padding: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+#expenseContainer{
+    border: 1px solid black;
+    flex-wrap: wrap;
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+};
+
